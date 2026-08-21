@@ -1,23 +1,14 @@
 {
-  "name": "bible-strong-avatar-lab",
+  "name": "avatar-lab",
   "version": "0.1.0",
   "description": "A browser-based picker for brand SVG avatars and their poses.",
-  "author": "Stéphane Montlouis-Calixte",
-  "homepage": "https://avatars.bible-strong.app",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/smontlouis/bible-strong-avatar-lab.git"
-  },
-  "bugs": {
-    "url": "https://github.com/smontlouis/bible-strong-avatar-lab/issues"
-  },
-  "license": "AGPL-3.0-only",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@10.34.5",
   "engines": {
     "node": ">=22.12.0"
   },
+  "license": "AGPL-3.0-only",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

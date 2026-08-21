@@ -2,8 +2,6 @@
 
 A browser lab for brand SVG avatars. Choose **Popi** or **Coni**, pick a pose, then export a still drawing, a loading animation, or a tiny icon for transitions.
 
-Website: [avatars.bible-strong.app](https://avatars.bible-strong.app) · Source: [GitHub](https://github.com/smontlouis/bible-strong-avatar-lab)
-
 The application runs entirely in the browser. The current character, pose and recipe are stored locally. No account or backend is required.
 
 ## Getting started
@@ -38,16 +36,13 @@ Open [http://localhost:5173](http://localhost:5173).
 ## Technical overview
 
 - **React 19** for the picker UI.
+- **Vite 8** for development and production builds.
 - **TypeScript** in strict mode.
-- **Vite 8** for development and production.
-- **SVG files** under `public/brand/popi` and `public/brand/coni`.
-- **Tailwind CSS 4** and reusable components under `src/components/ui/`.
-- **Vitest** covers the catalog, recipes, and selection persistence.
-
-## Persistence and privacy
-
-There is no remote backend. The selected avatar, pose and recipe are stored in the browser's local storage.
+- **Vitest** for focused domain tests.
+- Catalog data and selection parsing stay framework-independent under `src/features/catalog/`.
+- Motion recipes and SMIL wrapping live under `src/features/motion/`.
+- The visible lab UI lives under `src/features/picker/`.
 
 ## License
 
-Avatar Lab is licensed under the [GNU Affero General Public License v3.0](./LICENSE).
+AGPL-3.0-only.

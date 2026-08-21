@@ -4,3 +4,4 @@ pnpm-debug.log*
 *.local
 .DS_Store
 coverage/
+.vercel
