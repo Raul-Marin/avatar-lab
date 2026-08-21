@@ -2,8 +2,9 @@
 
 ## Project
 
-Bible Strong Avatar Lab is a standalone React 19 + Vite 8 application for procedural SVG avatars.
-Read `CONTEXT.md` before changing behavior or persistence semantics.
+Avatar Lab is a standalone React 19 + Vite 8 lab for brand SVG avatars,
+loaders and transition icons.
+Read `CONTEXT.md` before changing selection or persistence semantics.
 
 ## Commands
 
@@ -18,17 +19,14 @@ pnpm check
 ## Engineering rules
 
 - Use TypeScript in strict mode.
-- Keep geometry, playback and document operations framework-independent.
-- Preserve the split between durable React state and high-frequency Motion values.
+- Keep catalog data and selection parsing framework-independent.
 - Do not use `useMemo`, `useCallback` or `memo`; React Compiler handles memoization.
 - Add or update focused tests for domain behavior.
 - Run `pnpm typecheck` and the relevant test file while working, then `pnpm check` before committing.
-- `src/features/export/standaloneEngine.generated.ts` is generated. Update it with `pnpm engine`, never by hand.
-- Keep English, French and Simplified Chinese copy synchronized across `src/i18n/index.ts` and `src/i18n/zh.ts`.
-- Preserve project JSON compatibility only with the current pre-release schema unless a migration is explicitly requested.
+- Keep the picker copy in English only.
 
 ## UI conventions
 
 - Reuse components under `src/components/ui/` rather than adding one-off controls.
-- Keep selection, hover, focus and destructive actions visually consistent across avatars, expressions and animations.
+- Keep selection, hover and focus visually consistent across characters and poses.
 - Prefer transform/opacity animation over layout animation for continuous interactions.
